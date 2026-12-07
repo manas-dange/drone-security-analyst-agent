@@ -1,0 +1,92 @@
+[
+  {
+    "frame_id": 1,
+    "description": "Drone docked and starting morning perimeter sweep; driveway clear",
+    "telemetry": {
+      "timestamp": "08:00",
+      "location": "dock",
+      "altitude_m": 2.0,
+      "battery_pct": 98
+    }
+  },
+  {
+    "frame_id": 2,
+    "description": "Delivery van parked briefly at loading dock",
+    "telemetry": {
+      "timestamp": "09:15",
+      "location": "loading dock",
+      "altitude_m": 18.0,
+      "battery_pct": 92
+    }
+  },
+  {
+    "frame_id": 3,
+    "description": "Blue Ford F150 spotted entering garage",
+    "telemetry": {
+      "timestamp": "12:00",
+      "location": "garage",
+      "altitude_m": 15.0,
+      "battery_pct": 88
+    }
+  },
+  {
+    "frame_id": 4,
+    "description": "Maintenance worker inspecting solar panels on east fence",
+    "telemetry": {
+      "timestamp": "14:10",
+      "location": "east fence",
+      "altitude_m": 20.0,
+      "battery_pct": 81
+    }
+  },
+  {
+    "frame_id": 5,
+    "description": "Blue Ford F150 entered again near garage",
+    "telemetry": {
+      "timestamp": "15:30",
+      "location": "garage",
+      "altitude_m": 16.0,
+      "battery_pct": 74
+    }
+  },
+  {
+    "frame_id": 6,
+    "description": "Perimeter clear at main gate during dusk patrol",
+    "telemetry": {
+      "timestamp": "19:45",
+      "location": "main gate",
+      "altitude_m": 18.0,
+      "battery_pct": 62
+    }
+  },
+  {
+    "frame_id": 7,
+    "description": "Person standing near main gate in dark jacket",
+    "telemetry": {
+      "timestamp": "00:01",
+      "location": "main gate",
+      "altitude_m": 14.0,
+      "battery_pct": 48
+    }
+  },
+  {
+    "frame_id": 8,
+    "description": "Person loitering near main gate looking at keypad",
+    "telemetry": {
+      "timestamp": "00:03",
+      "location": "main gate",
+      "altitude_m": 14.0,
+      "battery_pct": 44
+    }
+  },
+  {
+    "frame_id": 9,
+    "description": "Drone returning over south perimeter; battery dropping",
+    "telemetry": {
+      "timestamp": "00:08",
+      "location": "south perimeter",
+      "altitude_m": 12.0,
+      "battery_pct": 18
+    }
+  }
+]
